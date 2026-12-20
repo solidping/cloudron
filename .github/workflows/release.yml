@@ -48,8 +48,13 @@ jobs:
         uses: docker/login-action@v4.8.0
         with:
           registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          # The image stays under ghcr.io/fclairamb even once the repository
+          # belongs to the solidping organization: packages do not follow a
+          # transfer, and every existing reference points there. After the move
+          # GITHUB_TOKEN cannot write it, so GHCR_LEGACY_TOKEN (a classic token
+          # of fclairamb with write:packages) takes over.
+          username: ${{ secrets.GHCR_LEGACY_TOKEN && 'fclairamb' || github.actor }}
+          password: ${{ secrets.GHCR_LEGACY_TOKEN || secrets.GITHUB_TOKEN }}
       - if: steps.version.outputs.release == 'true'
         run: docker push "$IMAGE:${{ steps.version.outputs.version }}"
       - if: steps.version.outputs.release == 'true'
