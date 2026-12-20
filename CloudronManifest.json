@@ -12,9 +12,9 @@
   "website": "https://www.solidping.io",
   "documentationUrl": "https://docs.solidping.io/installation/cloudron",
   "packagerName": "SolidPing",
-  "packagerUrl": "https://github.com/fclairamb/solidping-cloudron",
+  "packagerUrl": "https://github.com/solidping/cloudron",
   "icon": "file://logo.png",
-  "iconUrl": "https://raw.githubusercontent.com/fclairamb/solidping/main/res/logo_256.png",
+  "iconUrl": "https://raw.githubusercontent.com/solidping/solidping/main/res/logo_256.png",
   "tags": [
     "monitoring",
     "uptime",

@@ -10,13 +10,13 @@ SolidPing is a Cloudron community app. In the Cloudron dashboard, open **App Sto
 **Community apps** (Cloudron 9.1 or later) and give this URL:
 
 ```
-https://raw.githubusercontent.com/fclairamb/solidping-cloudron/main/CloudronVersions.json
+https://raw.githubusercontent.com/solidping/cloudron/main/CloudronVersions.json
 ```
 
 Or with the [Cloudron CLI](https://docs.cloudron.io/packaging/cli/):
 
 ```bash
-cloudron install --versions-url https://raw.githubusercontent.com/fclairamb/solidping-cloudron/main/CloudronVersions.json --location status
+cloudron install --versions-url https://raw.githubusercontent.com/solidping/cloudron/main/CloudronVersions.json --location status
 ```
 
 Cloudron picks up new versions of the package from the same URL.
@@ -66,6 +66,6 @@ On a Cloudron of your own: `cloudron build` then `cloudron install` (or `cloudro
 
 ## Related
 
-- [fclairamb/solidping](https://github.com/fclairamb/solidping): the server, its image and the
+- [solidping/solidping](https://github.com/solidping/solidping): the server, its image and the
   docs.
 - [Cloudron packaging docs](https://docs.cloudron.io/packaging/).

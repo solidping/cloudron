@@ -42,7 +42,7 @@ with open("CHANGELOG", encoding="utf-8") as f:
 entry = (
     f"[{version}]\n"
     f"* Update SolidPing to {upstream}\n"
-    f"* SolidPing release notes: https://github.com/fclairamb/solidping/releases/tag/v{upstream}\n\n"
+    f"* SolidPing release notes: https://github.com/solidping/solidping/releases/tag/v{upstream}\n\n"
 )
 with open("CHANGELOG", "w", encoding="utf-8") as f:
     f.write(entry + changelog)
