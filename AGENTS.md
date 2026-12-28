@@ -7,7 +7,7 @@ User guide: `web/docs/docs/installation/cloudron.md` in `../solidping`.
 
 ## Rules
 
-- The package runs the released SolidPing binary, copied from `ghcr.io/fclairamb/solidping:<version>`.
+- The package runs the released SolidPing binary, copied from `ghcr.io/solidping/solidping:<version>`.
   Never patch or rebuild SolidPing here: a missing behaviour is a change in `../solidping`.
 - `start.sh` only maps Cloudron's addons and paths to `SP_*` variables. Everything written goes under
   `/app/data`; `/app/code` is read-only at run time.

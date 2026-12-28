@@ -9,7 +9,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 
-upstream=$(sed -n 's#^FROM ghcr.io/fclairamb/solidping:\([0-9][0-9.]*\).*#\1#p' Dockerfile)
+upstream=$(sed -n 's#^FROM ghcr.io/solidping/solidping:\([0-9][0-9.]*\).*#\1#p' Dockerfile)
 [ -n "$upstream" ] || { echo "no SolidPing version in Dockerfile" >&2; exit 1; }
 
 python3 - "$upstream" <<'PY'
